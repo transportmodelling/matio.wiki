@@ -22,7 +22,11 @@ Common keys that are always required:
    <tr>
     <td>format</td>
     <td>Format of the file containing the matrices</td>
-    <td>txt (Text format) <br> mtp (Minutp format) <br> 4g (4g Format)</td>
+    <td>txt (Text format) <br> 
+        mtp (Minutp format) <br> 
+        omx (Open Matrix Format) <br> 
+        4g (4g Format)
+    </td>
  </tbody>
 </table> 
 

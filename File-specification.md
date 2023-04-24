@@ -158,6 +158,13 @@ Additional output file keys (depending on the format):
     <td>0</td>
    </tr>
    <tr>
+    <td>omx</td>
+    <td>prec</td>
+    <td>Storage precision</td>
+    <td>float32 <br> float64</td>
+    <td>float32</td>
+   </tr>
+   <tr>
     <td rowspan="2">4g</td>
     <td>prec</td>
     <td>Storage precision</td>

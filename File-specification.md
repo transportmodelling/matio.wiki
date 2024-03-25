@@ -24,6 +24,7 @@ Common keys that are always required:
     <td>Format of the file containing the matrices</td>
     <td>txt (Text format) <br> 
         mtp (Minutp format) <br> 
+        visum (PTV Visum binary format) <br>
         omx (Open Matrix Format) <br> 
         4g (4g Format)
     </td>
